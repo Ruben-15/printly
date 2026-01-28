@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+}
+
+/* BACKGROUND */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Inter', 'Poppins', sans-serif;
+  background:
+    radial-gradient(circle at 20% 20%, #c7d2fe, transparent 45%),
+    radial-gradient(circle at 80% 25%, #a5b4fc, transparent 45%),
+    radial-gradient(circle at 50% 80%, #99f6e4, transparent 50%),
+    linear-gradient(180deg, #f8fafc, #eef2ff);
+  background-size: 200% 200%;
+  animation: bgFlow 30s ease infinite;
+}
+
+/* Smooth motion */
+@keyframes bgFlow {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+/* CENTERING */
+.wrapper {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  width: 380px;
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.18);
+}
+
+.home-card {
+  text-align: center;
+}
+
+/* LOGO */
+.logo-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo-icon {
+  width: 60px;
+  height: 60px;
+  margin: auto;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #555;
+}
+
+/* FEATURES */
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.features li {
+  margin: 8px 0;
+}
+
+/* FORM */
+label {
+  display: block;
+  margin-top: 14px;
+  font-size: 13px;
+  color: #444;
+}
+
+input, select {
+  width: 100%;
+  padding: 11px;
+  margin-top: 6px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+/* TOTAL */
+.total {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 18px 0;
+}
+
+/* BUTTONS */
+button {
+  width: 100%;
+  padding: 13px;
+  border-radius: 14px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button.primary {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+}
+
+/* HOME CTA */
+.cta-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-top: 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 16px 35px rgba(99,102,241,0.45);
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* TOAST */
+#toast {
+  position: fixed;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111827;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 14px;
+  font-size: 14px;
+  transition: 0.4s ease;
+  z-index: 1000;
+}
+
+#toast.show {
+  top: 20px;
+}
+
+/* OVERLAY */
+#overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15,23,42,0.55);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.overlay-card {
+  background: white;
+  padding: 32px 40px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.spinner {
+  width: 42px;
+  height: 42px;
+  border: 4px solid #ddd;
+  border-top: 4px solid #6366f1;
+  border-radius: 50%;
+  margin: auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

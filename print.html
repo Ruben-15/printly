@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Printly | Print</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP TOAST -->
+  <div id="toast"></div>
+
+  <!-- PROCESSING OVERLAY -->
+  <div id="overlay">
+    <div class="overlay-card">
+      <div class="spinner"></div>
+      <h3>Please wait</h3>
+      <p>Your print is being processed</p>
+    </div>
+  </div>
+
+  <div class="wrapper">
+    <div class="card">
+
+      <div class="logo-box">
+        <div class="logo-icon">🖨️</div>
+        <h1>Printly</h1>
+        <p class="subtitle">Print smarter. Collect faster.</p>
+      </div>
+
+      <label>Upload File</label>
+      <input type="file">
+
+      <label>Copies</label>
+      <input type="number" id="copies" value="1" min="1">
+
+      <label>Print Type</label>
+      <select id="printType">
+        <option value="bw">Black & White</option>
+        <option value="color">Color</option>
+      </select>
+
+      <label>Print Side</label>
+      <select id="side">
+        <option value="single">Single Side</option>
+        <option value="double">Double Side</option>
+      </select>
+
+      <div class="total">₹ <span id="amount">0</span></div>
+
+      <button onclick="calculate()">Calculate</button>
+      <button class="primary" onclick="placeOrder()">Proceed</button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
